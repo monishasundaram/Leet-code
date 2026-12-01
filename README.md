@@ -99,6 +99,7 @@ Happy Coding! 🚀
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/monishasundaram/Leet-code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/monishasundaram/Leet-code/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/monishasundaram/Leet-code/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/monishasundaram/Leet-code/tree/master/1201-ugly-number-iii) |
 | [1323-maximum-69-number](https://github.com/monishasundaram/Leet-code/tree/master/1323-maximum-69-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/monishasundaram/Leet-code/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/monishasundaram/Leet-code/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -275,6 +276,7 @@ Happy Coding! 🚀
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/monishasundaram/Leet-code/tree/master/1201-ugly-number-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/monishasundaram/Leet-code/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Enumeration
 |  |
@@ -285,6 +287,7 @@ Happy Coding! 🚀
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/monishasundaram/Leet-code/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/monishasundaram/Leet-code/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/monishasundaram/Leet-code/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/monishasundaram/Leet-code/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -306,6 +309,7 @@ Happy Coding! 🚀
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/monishasundaram/Leet-code/tree/master/1201-ugly-number-iii) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/monishasundaram/Leet-code/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/monishasundaram/Leet-code/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Bit Manipulation
@@ -437,4 +441,20 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/monishasundaram/Leet-code/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/monishasundaram/Leet-code/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/monishasundaram/Leet-code/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/monishasundaram/Leet-code/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/monishasundaram/Leet-code/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
