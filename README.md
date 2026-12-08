@@ -93,6 +93,7 @@ Happy Coding! 🚀
 | [1795-rearrange-products-table](https://github.com/monishasundaram/Leet-code/tree/master/1795-rearrange-products-table) |
 | [1907-count-salary-categories](https://github.com/monishasundaram/Leet-code/tree/master/1907-count-salary-categories) |
 | [1965-employees-with-missing-information](https://github.com/monishasundaram/Leet-code/tree/master/1965-employees-with-missing-information) |
+| [3475-dna-pattern-recognition](https://github.com/monishasundaram/Leet-code/tree/master/3475-dna-pattern-recognition) |
 ## Math
 |  |
 | ------- |
