@@ -58,6 +58,7 @@ Happy Coding! 🚀
 | [3665-twisted-mirror-path-count](https://github.com/monishasundaram/Leet-code/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/monishasundaram/Leet-code/tree/master/3693-climbing-stairs-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/monishasundaram/Leet-code/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/monishasundaram/Leet-code/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/monishasundaram/Leet-code/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/monishasundaram/Leet-code/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3875-construct-uniform-parity-array-i](https://github.com/monishasundaram/Leet-code/tree/master/3875-construct-uniform-parity-array-i) |
@@ -126,6 +127,7 @@ Happy Coding! 🚀
 | [3411-maximum-subarray-with-equal-products](https://github.com/monishasundaram/Leet-code/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3516-find-closest-person](https://github.com/monishasundaram/Leet-code/tree/master/3516-find-closest-person) |
 | [3524-find-x-value-of-array-i](https://github.com/monishasundaram/Leet-code/tree/master/3524-find-x-value-of-array-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/monishasundaram/Leet-code/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/monishasundaram/Leet-code/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/monishasundaram/Leet-code/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/monishasundaram/Leet-code/tree/master/3871-count-commas-in-range-ii) |
@@ -274,6 +276,7 @@ Happy Coding! 🚀
 | [2567-minimum-score-by-changing-two-elements](https://github.com/monishasundaram/Leet-code/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/monishasundaram/Leet-code/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/monishasundaram/Leet-code/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/monishasundaram/Leet-code/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/monishasundaram/Leet-code/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/monishasundaram/Leet-code/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Breadth-First Search
@@ -396,6 +399,7 @@ Happy Coding! 🚀
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/monishasundaram/Leet-code/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/monishasundaram/Leet-code/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/monishasundaram/Leet-code/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/monishasundaram/Leet-code/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/monishasundaram/Leet-code/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Merge Sort
 |  |
