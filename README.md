@@ -30,6 +30,7 @@ Happy Coding! 🚀
 | [1672-richest-customer-wealth](https://github.com/monishasundaram/Leet-code/tree/master/1672-richest-customer-wealth) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/monishasundaram/Leet-code/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1882-process-tasks-using-servers](https://github.com/monishasundaram/Leet-code/tree/master/1882-process-tasks-using-servers) |
+| [1992-find-all-groups-of-farmland](https://github.com/monishasundaram/Leet-code/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/monishasundaram/Leet-code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/monishasundaram/Leet-code/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/monishasundaram/Leet-code/tree/master/2097-valid-arrangement-of-pairs) |
@@ -257,6 +258,7 @@ Happy Coding! 🚀
 | ------- |
 | [0617-merge-two-binary-trees](https://github.com/monishasundaram/Leet-code/tree/master/0617-merge-two-binary-trees) |
 | [1202-smallest-string-with-swaps](https://github.com/monishasundaram/Leet-code/tree/master/1202-smallest-string-with-swaps) |
+| [1992-find-all-groups-of-farmland](https://github.com/monishasundaram/Leet-code/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/monishasundaram/Leet-code/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/monishasundaram/Leet-code/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/monishasundaram/Leet-code/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -287,6 +289,7 @@ Happy Coding! 🚀
 | ------- |
 | [0617-merge-two-binary-trees](https://github.com/monishasundaram/Leet-code/tree/master/0617-merge-two-binary-trees) |
 | [1202-smallest-string-with-swaps](https://github.com/monishasundaram/Leet-code/tree/master/1202-smallest-string-with-swaps) |
+| [1992-find-all-groups-of-farmland](https://github.com/monishasundaram/Leet-code/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/monishasundaram/Leet-code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Geometry
 |  |
@@ -381,6 +384,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/monishasundaram/Leet-code/tree/master/1672-richest-customer-wealth) |
+| [1992-find-all-groups-of-farmland](https://github.com/monishasundaram/Leet-code/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/monishasundaram/Leet-code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/monishasundaram/Leet-code/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/monishasundaram/Leet-code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
