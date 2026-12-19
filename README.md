@@ -30,6 +30,7 @@ Happy Coding! 🚀
 | [1672-richest-customer-wealth](https://github.com/monishasundaram/Leet-code/tree/master/1672-richest-customer-wealth) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/monishasundaram/Leet-code/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1882-process-tasks-using-servers](https://github.com/monishasundaram/Leet-code/tree/master/1882-process-tasks-using-servers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/monishasundaram/Leet-code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/monishasundaram/Leet-code/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/monishasundaram/Leet-code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/monishasundaram/Leet-code/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -161,6 +162,7 @@ Happy Coding! 🚀
 | ------- |
 | [0148-sort-list](https://github.com/monishasundaram/Leet-code/tree/master/0148-sort-list) |
 | [0202-happy-number](https://github.com/monishasundaram/Leet-code/tree/master/0202-happy-number) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/monishasundaram/Leet-code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/monishasundaram/Leet-code/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/monishasundaram/Leet-code/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/monishasundaram/Leet-code/tree/master/3884-first-matching-character-from-both-ends) |
@@ -205,6 +207,7 @@ Happy Coding! 🚀
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/monishasundaram/Leet-code/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/monishasundaram/Leet-code/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1844-replace-all-digits-with-characters](https://github.com/monishasundaram/Leet-code/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/monishasundaram/Leet-code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/monishasundaram/Leet-code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/monishasundaram/Leet-code/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/monishasundaram/Leet-code/tree/master/2243-calculate-digit-sum-of-a-string) |
