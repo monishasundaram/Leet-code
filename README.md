@@ -83,6 +83,7 @@ Happy Coding! 🚀
 ## Database
 |  |
 | ------- |
+| [0176-second-highest-salary](https://github.com/monishasundaram/Leet-code/tree/master/0176-second-highest-salary) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/monishasundaram/Leet-code/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/monishasundaram/Leet-code/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0595-big-countries](https://github.com/monishasundaram/Leet-code/tree/master/0595-big-countries) |
