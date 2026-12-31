@@ -486,6 +486,7 @@ Happy Coding! 🚀
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/monishasundaram/Leet-code/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/monishasundaram/Leet-code/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/monishasundaram/Leet-code/tree/master/2097-valid-arrangement-of-pairs) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/monishasundaram/Leet-code/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
